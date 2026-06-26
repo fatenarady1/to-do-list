@@ -1,0 +1,188 @@
+/* font awosome */
+@import url('./all.min.css');
+
+
+/* bootstrap file */
+@import url('./bootstrap.min.css');
+
+/* colors file */
+@import url('./colors.css');
+
+
+/* responsive file */
+@import url('./responsive.css');
+
+/* print */
+@import url('./print.css');
+
+
+/* main file */
+
+ body {
+    height: 100%;
+    overflow: hidden;
+}
+
+.content .row .image img{
+    object-fit: cover;
+}
+
+.content .row #todo {
+
+    background-color: var(--offWhite);
+    box-shadow: -4px 0 20px 4px rgb(0, 0, 0, 0.10);
+    padding-left:clamp(20,2vw,80);
+    padding-right:clamp(20,2vw,80);
+    padding-top:clamp(10,2vw,40);
+    padding-bottom:clamp(10,2vw,40);
+    /* padding: 20px 10px; */
+    height: 100vh;
+    overflow-y: auto;
+    gap: 24px;
+
+    }
+
+
+
+
+.content .row #todo #add-task {
+
+    padding: 12px 18px;
+    width: 480px;
+    height: 46px;
+    box-shadow: 0 4px 10px 0 rgb(0, 0, 0, 0.10);
+    border: 0;
+    border-radius: 8px;
+    color: var(--black);
+    
+}
+
+.content .row #todo #add-task:focus {
+    outline: none;
+    border: 2px solid #09b285;
+
+}
+
+.content .row #todo #add-task::placeholder {
+
+    color: var(--grey);
+    font-weight: 400;
+    font-size:  clamp(12px, 2vw, 18px);
+    line-height: 100%;
+    letter-spacing: 0%;
+    
+
+}
+
+
+.left {
+
+    display: flex;
+    gap: 10px;
+}
+
+/* filters */
+
+
+
+
+.content .row #todo .filters {
+
+    gap: 24px;
+}
+
+
+
+.content .row #todo .filters button{
+ 
+    flex-wrap: nowrap;
+    border: 0;
+    background-color: var(--dark-green);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px 0 rgb(0, 0, 0, 0.10);
+    padding: 8px 24px;
+    font-size: clamp(12px, 2vw, 14px);
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: var(--black);
+}
+
+
+.content .row #todo .filters button:hover {
+
+    background-color: var(--green);
+    color: var(--white);
+  
+}
+
+
+.content .row #todo .filters button:hover span{
+
+    color: var(--white);
+}
+
+
+.content .row #todo .filters button span {
+    
+    color: var(--green);
+}
+
+
+ /* tasks */
+
+ .content .row #todo #task-items {
+
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+
+ }
+
+
+.content .row #todo #task-items .task{
+    
+    color: var(--black);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    height: 48px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px 0 rgb(0, 0, 0, 0.10);
+    font-weight: 400;
+    font-size: clamp(13px, 2vw, 16px);
+    line-height: 100%;
+    letter-spacing: 0%;
+    background-color: var(--white);
+    padding-left: 16px;
+    padding-right: 16px;
+    box-shadow: 0 4px 10px 0 rgb(0, 0, 0, 0.10);
+} 
+
+
+.hidden-btn {
+    display: none;
+}
+
+.task:hover .hidden-btn {
+    display: block;
+}
+.content .row #todo #task-items .task  input[type="checkbox"]{
+
+    appearance: none;
+    width: 14px;
+    height: 14px;
+    border: 1.5px solid var(--grey);
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+.content .row #todo #task-items .task input:checked {
+
+    background-image: url('../img/vector.png');
+    background-size: 14.967880249023438px 15.25629997253418px;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}

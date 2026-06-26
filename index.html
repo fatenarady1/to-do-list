@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./css/main.css" rel="stylesheet">
+    <title>Todo</title>
+</head>
+<body>
+
+    <div class="content">
+            <div class="row vh-100">
+                <div class="col-12 col-md-12 col-lg-6">
+                        <div class="image h-100 d-flex justify-content-center align-items-center">
+                            <img class="img-fluid" src="./img/art.png" alt="art">
+                        </div>
+                </div>
+
+                <div class="col-12 col-md-12 col-lg-6">
+                    <div id="todo" class=" vh-100 d-flex flex-column align-items-center">
+                        <input class="w-100 responsive-text " id= "add-task" type="text" placeholder="Add new task to your to-do list...">
+                        
+                        <div class="filters w-100 d-flex">
+                            <!-- FIXME: -->
+                            <button  class="filter-btn active responsive-text" data-type="all">All
+                                <span id="all-count" class="task-count responsive-text">(0)</span>
+                            </button>
+
+                            <button class="filter-btn responsive-text" data-type="todo">To-Do
+                                <span id="todo-count" class="task-count responsive-text">(0)</span>
+                            </button>
+
+                            <button class="filter-btn responsive-text" data-type="done">Done
+                                <span id="done-count" class="task-count responsive-text">(0)</span>
+                            </button>
+
+                        </div>
+
+
+                        <ul id="task-items" class="list-unstyled">
+                            
+                        </ul>
+ 
+                    </div>
+
+                </div>
+
+
+            </div>
+    </div>
+   <script src="./js/all.min.js"></script>
+
+   <script src="./js/bootstrap.bundle.min.js"></script>
+   <script src="./js/main.js"></script>
+</body>
+</html>
